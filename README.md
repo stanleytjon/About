@@ -6,3 +6,5 @@
 - AI or SI? How come people are afraid of it?
 - Do you like AI or SI?
 - [Courseraue5Fundamentalsstanleytjon.pdf](https://github.com/user-attachments/files/35803348/Courseraue5Fundamentalsstanleytjon.pdf)
+- <img width="1920" height="1080" alt="ST" src="https://github.com/user-attachments/assets/8f79fb8a-770a-4057-8b95-f89982de4ded" />
+- <img width="1920" height="1080" alt="UECERTIFICATE" src="https://github.com/user-attachments/assets/3b59e625-9b42-4b58-85a1-8aec9aa1e552" />
