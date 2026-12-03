@@ -5,4 +5,4 @@
 - Living in the age of AI just like you! 
 - AI or SI? How come people are afraid of it?
 - Do you like AI or SI?
-[Courseraue5Fundamentalsstanleytjon.pdf](https://github.com/user-attachments/files/35803348/Courseraue5Fundamentalsstanleytjon.pdf)
+- [Courseraue5Fundamentalsstanleytjon.pdf](https://github.com/user-attachments/files/35803348/Courseraue5Fundamentalsstanleytjon.pdf)
